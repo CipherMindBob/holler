@@ -1,0 +1,22 @@
+{
+  "title": "Just for Fun",
+  "description": "A cool little corner of the site with a dash of humor.",
+  "blocks": [
+    {
+      "type": "hero",
+      "props": {
+        "title": "Welcome to the Cool Corner",
+        "subtitle": "Warning: this page contains zero useful information and a dangerously high amount of awesome.",
+        "buttonText": "Take me home",
+        "buttonLink": "/"
+      }
+    },
+    {
+      "type": "text",
+      "props": {
+        "heading": "Why this page exists",
+        "body": "Honestly? We had some extra space and a dream.\n\nFun fact: this page was built at the speed of cool, powered by good vibes and at least one questionable pun.\n\nThanks for stopping by. You may now return to your regularly scheduled awesome day."
+      }
+    }
+  ]
+}
