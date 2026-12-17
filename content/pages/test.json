@@ -1,0 +1,11 @@
+{
+  "title": "Test",
+  "blocks": [
+    {
+      "type": "hero",
+      "props": {
+        "title": "Hello World"
+      }
+    }
+  ]
+}
