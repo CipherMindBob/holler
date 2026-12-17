@@ -1,0 +1,15 @@
+{
+    "title": "Home",
+    "description": "A site you can edit by chatting with it.",
+    "blocks": [
+      {
+        "type": "hero",
+        "props": {
+          "title": "Edit this site by chatting",
+          "subtitle": "Click the chat button in the corner and ask for a new page.",
+          "buttonText": "Learn more",
+          "buttonLink": "/"
+        }
+      }
+    ]
+  }
